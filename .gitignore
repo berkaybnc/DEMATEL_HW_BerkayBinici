@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+env/
+venv/
+ENV/
+
+# IDEs
+.idea/
+.vscode/
+
+# Project Specific
+dematel_results_updated.png
+dematel_results_csv.png
+dematel_sonuc_diyagrami.png
+test_results.xlsx
+test_plot.png
+dematel_analiz_raporu.xlsx
+dematel_analiz_sonuclari.xlsx
+
+# Data
+input_matrix.csv

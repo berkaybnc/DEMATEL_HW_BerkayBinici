@@ -1,0 +1,19 @@
+[[0. 3. 2.]
+ [1. 0. 2.]
+ [0. 2. 0.]]
+0.2
+[[0.  0.6 0.4]
+ [0.2 0.  0.4]
+ [0.  0.4 0. ]]
+[[1. 0. 0.]
+ [0. 1. 0.]
+ [0. 0. 1.]]
+
+results based on Critera for D-R:
+Price -> D: 2.256, R: 0.628, D-R: 1.628
+Quality -> D: 1.442, R: 2.140, D-R: -0.698
+Delivery -> D: 0.977, R: 1.907, D-R: -0.930
+results based on Critera for D+R:
+Price -> D: 2.256, R: 0.628, D+R: 2.884
+Quality -> D: 1.442, R: 2.140, D+R: 3.581
+Delivery -> D: 0.977, R: 1.907, D+R: 2.884
